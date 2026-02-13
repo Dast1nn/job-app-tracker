@@ -5,8 +5,8 @@ import { redirect } from 'next/navigation'
 import connectDB from '../db'
 import { initUserBoard } from '../init-user-board'
 
-const mongoosInstance = await connectDB()
-const client = mongoosInstance.connection.getClient()
+const mongooseInstance = await connectDB()
+const client = mongooseInstance.connection.getClient()
 const db = client.db()
 
 export const auth = betterAuth({
